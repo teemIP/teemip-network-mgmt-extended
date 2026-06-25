@@ -1,4 +1,4 @@
-# ![](https://wiki.teemip.net/lib/exe/fetch.php?media=extensions:picto_networkmanagementextended.png) teemIP Network Management Extended
+# ![](https://wiki.teemip.com/lib/exe/fetch.php?media=extensions:picto_networkmanagementextended.png) teemIP Network Management Extended
 
 teemIP extension that provides advanced classes for network management.
 
@@ -18,6 +18,6 @@ Comprehensive documentation can be found on teemIP’s [wiki][1], namely in the 
 
 [Network Management Extended][2]
 
-[1]: https://wiki.teemip.net
+[1]: https://wiki.teemip.com
 
-[2]: https://wiki.teemip.net/doku.php?id=extensions:teemip-network-mgmt-extended
+[2]: https://wiki.teemip.com/doku.php?id=extensions:teemip-network-mgmt-extended
