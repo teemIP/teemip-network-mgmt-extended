@@ -415,7 +415,7 @@ Dict::Add('EN US', 'English', 'English', array(
 	'Class:NetworkFlow/Attribute:name' => 'Common name',
 	'Class:NetworkFlow/Attribute:name+' => 'Provides a more user friendly or business oriented name to the network flow.',
 	'Class:NetworkFlow/Attribute:org_id' => 'Organization',
-	'Class:NetworkFlow/Attribute:org_id+' => 'Organization that the credentials belongs to',
+	'Class:NetworkFlow/Attribute:org_id+' => 'Organization that the network flow belongs to',
 	'Class:NetworkFlow/Attribute:org_name' => 'Organization name',
 	'Class:NetworkFlow/Attribute:org_name+' => '',
 	'Class:NetworkFlow/Attribute:protocol' => 'Protocol',
